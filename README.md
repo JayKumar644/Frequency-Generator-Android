@@ -9,6 +9,7 @@ Many phones automatically mute or put standard external USB-C/3.5mm DACs into sl
 - **Adjustable Frequency Control:** Set the output frequency as needed.
 - **Volume / Gain Control:** Keep the signal at a low, subtle level while using other apps.
 - **Simple Start / Stop Controls:** Quickly enable or disable the keep-alive signal.
+- **Background Usage:** When you close the app it takes only 10-15mb ram in background.
 - **Lightweight Utility:** Built specifically for everyday DAC keep-alive use on Android.
 
 ## Screenshot
