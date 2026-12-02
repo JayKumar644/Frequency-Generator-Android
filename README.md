@@ -12,7 +12,7 @@ Many phones automatically mute or put standard external USB-C/3.5mm DACs into sl
 - **Lightweight Utility:** Built specifically for everyday DAC keep-alive use on Android.
 
 ## Screenshot
-![App Screenshot](https://github.com/user-attachments/assets/d6df37f5-3e69-475b-aef9-...)
+![App Screenshot]([https://github.com/user-attachments/assets/d6df37f5-3e69-475b-aef9-...](https://private-user-images.githubusercontent.com/108847418/726022320-d6df37f5-3e69-475b-aef9-bd4370c8791a.jpg?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3OTYxODY0OTIsIm5iZiI6MTc5NjE4NjE5MiwicGF0aCI6Ii8xMDg4NDc0MTgvNzI2MDIyMzIwLWQ2ZGYzN2Y1LTNlNjktNDc1Yi1hZWY5LWJkNDM3MGM4NzkxYS5qcGc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjYxMjAyJTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI2MTIwMlQwNDM2MzJaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT0xNWE5MmVhMmU4OTMyM2JmNjVjYjQxMmU2NDg1M2JmZjQyMmEzMWZlOWI2MDRkZmY0ZjMwZjljMzJiMjk5YzdkJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCZyZXNwb25zZS1jb250ZW50LXR5cGU9aW1hZ2UlMkZqcGVnIn0.K7wtOm0HHUZ1b0durpqDoh-nYfMeJ3_j9oryn68a3aE))
 *(Replace this link with your full screenshot URL or upload the image to a `screenshots/` folder in this repo.)*
 
 ## Installation
