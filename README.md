@@ -1,6 +1,6 @@
 # [App Name] — DAC Keep-Alive Frequency Generator
 
-An Android frequency generator app built with AI to keep standard external DACs active and prevent them from auto-muting or going to sleep on phones.
+An Android frequency generator app built with 100% AI to keep standard external DACs active and prevent them from auto-muting or going to sleep on phones.
 
 ## Why I Built This
 Many phones automatically mute or put standard external USB-C/3.5mm DACs into sleep mode when audio playback stops, drops to very low levels, or switches between apps. This app generates a controllable frequency signal to keep the audio stream active so your DAC stays awake and responsive.
